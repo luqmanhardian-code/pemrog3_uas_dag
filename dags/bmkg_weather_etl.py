@@ -293,7 +293,7 @@ def load(csv_path):
 
 # ---------- DAG ----------
 default_args = {
-    "owner": "kelompok2",
+    "owner": "kelompoksatu",
     "retries": 3,
     "retry_delay": timedelta(minutes=1),
     "retry_exponential_backoff": True,
